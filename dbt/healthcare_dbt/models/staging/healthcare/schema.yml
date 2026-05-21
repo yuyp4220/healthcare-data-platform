@@ -1,0 +1,28 @@
+
+models:
+  - name: stg_patients
+    description: Cleaned patient data from raw healthcare source
+
+    columns:
+      - name: patient_id
+        description: Unique patient identifier
+        tests:
+          - not_null
+          - unique
+
+      - name: gender
+        description: Patient gender
+        tests:
+          - not_null
+
+      - name: age
+        description: Patient age
+
+      - name: diagnosis
+        description: Diagnosis category
+
+      - name: cost
+        description: Treatment cost
+
+      - name: age_group
+        description: Derived age group

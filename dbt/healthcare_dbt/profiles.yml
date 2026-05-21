@@ -1,0 +1,12 @@
+healthcare_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: postgres
+      user: admin
+      password: admin
+      port: 5432
+      dbname: healthcare_db
+      schema: staging
+      threads: 1
