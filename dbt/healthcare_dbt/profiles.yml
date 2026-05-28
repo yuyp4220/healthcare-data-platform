@@ -10,3 +10,15 @@ healthcare_dbt:
       dbname: healthcare_db
       schema: staging
       threads: 1
+
+healthcare_bigquery:
+  target: dev
+
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth
+      project: healthcare-data-platform26
+      dataset: healthcare_warehouse
+      threads: 1
+      location: europe-west4
